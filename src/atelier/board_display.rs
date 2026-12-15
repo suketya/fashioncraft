@@ -552,6 +552,8 @@ pub(super) fn sew_status(language: Language, mismatched: usize) -> String {
         // Chinese has no plural forms: one line counts for every number.
         (Language::Chinese, 0) => "可以缝合".into(),
         (Language::Chinese, n) => format!("{n} 条缝线长度不一致"),
+        (Language::Japanese, 0) => "縫い合わせ可能".into(),
+        (Language::Japanese, n) => format!("{n}本の縫い目の長さが一致していません"),
     }
 }
 
